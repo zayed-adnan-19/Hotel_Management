@@ -60,6 +60,7 @@ function deleteRoom(index) {
     rooms.splice(index, 1);
     localStorage.setItem("rooms", JSON.stringify(rooms));
     displayRooms();
+
   }
 }
 
@@ -93,7 +94,7 @@ loginBtn.addEventListener("click", () => {
   const pass = document.getElementById("adminPass").value;
 
   // simple static credentials
-  if (user === "admin" && pass === "1234") {
+  if (user === "Zayan" && pass === "230120") {
     alert("✅ Login Successful!");
     isLoggedIn = true;
     localStorage.setItem("isLoggedIn", true);
