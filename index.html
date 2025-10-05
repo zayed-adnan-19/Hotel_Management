@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zayan Continental Hotel Management</title>
+
+  <!--Add Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="logo">Zayan Continental</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#admin">Admin</a></li>
+      </ul>
+    </nav>
+    <button id="modeToggle">🌙</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Welcome to Zayan Continental</h1>
+      <p>Luxury & Comfort, All in One Place</p>
+      <button onclick="scrollToBooking()">Book Now</button>
+    </div>
+  </section>
+
+  <!-- Rooms -->
+  <section id="rooms" class="rooms">
+    <h2>Available Rooms</h2>
+    <div id="roomContainer" class="room-container"></div>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking" class="booking">
+    <h2>Book Your Stay</h2>
+    <form id="bookingForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="date" required>
+      <input type="number" placeholder="Number of Guests" min="1" required>
+      <button type="submit">Confirm Booking</button>
+    </form>
+  </section>
+
+  <!-- Admin Login -->
+  <section id="admin" class="admin">
+    <h2>Admin Panel</h2>
+    <div id="loginSection">
+      <p>Enter Admin Credentials</p>
+      <input type="text" id="adminUser" placeholder="Username">
+      <input type="password" id="adminPass" placeholder="Password">
+      <button id="loginBtn">Login</button>
+    </div>
+
+    <div id="adminPanel" class="hidden">
+      <button id="logoutBtn">Logout</button>
+      <form id="roomForm">
+        <input type="text" id="roomName" placeholder="Room Name" required>
+        <input type="text" id="roomDesc" placeholder="Description" required>
+        <input type="number" id="roomPrice" placeholder="Price" required>
+        <input type="text" id="roomImg" placeholder="Image URL" required>
+        <button type="submit">Add Room</button>
+      </form>
+      <div id="adminRoomList"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="social-links">
+      <a href="#">Facebook</a> | 
+      <a href="#">Twitter</a> | 
+      <a href="#">Instagram</a>
+    </div>  
+    <p>&copy; 2025 Zayan Continental | All Rights Reserved</p>
+    <p>Developed by Zayed Adnan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
